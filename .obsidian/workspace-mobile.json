@@ -1,0 +1,203 @@
+{
+  "main": {
+    "id": "b560ea5326709b4a",
+    "type": "split",
+    "children": [
+      {
+        "id": "0c1fd16cc6276a5a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2cffd4f4de9ab9df",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Preaching/Kaligtasan - Ang Kaloob na Kaligtasan.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Kaligtasan - Ang Kaloob na Kaligtasan"
+            }
+          },
+          {
+            "id": "ef859bba11a7b639",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Preaching/Kaligtasan - Ang Kaloob na Kaligtasan.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Kaligtasan - Ang Kaloob na Kaligtasan"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1ff96e9c4faeadc4",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "5249d3caa70b3cb3",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "c7dcbe4a74652d40",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "60199f56cb95abbd",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "40ed887ca27e4ffe",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "All properties"
+        }
+      },
+      {
+        "id": "0678142894baeca6",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "83055451e75da58b",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "f1fc8201aa612946",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Preaching/Kaligtasan - Ang Kaloob na Kaligtasan.md",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "7359aa4b155feec8",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "BibleStudy/Sanctification.md",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "2b8b6d95b524c612",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "BibleStudy/Sanctification.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "ef859bba11a7b639",
+  "lastOpenFiles": [
+    "Preaching/Katiyakan - Ang Katiyakan ng Kaligtasan.md",
+    "Preaching/Kaligtasan - Ang Kaloob na Kaligtasan.md",
+    "Preaching/Buhay Kristyano - Pagharap sa Pagsubok.md",
+    "BibleStudy/Reconciliation.md",
+    "BibleStudy/Sanctification.md",
+    "Preaching/Pagharap sa Pagsubok.md"
+  ]
+}
